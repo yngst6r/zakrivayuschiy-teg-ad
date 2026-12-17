@@ -41,3 +41,18 @@
 .like-icon { inline-size: 39px; block-size: 36px; overflow: visible; }
 .save-button { display: flex; justify-self: center; align-items: center; gap: 8px; padding: 15px 20px; }
 .save-button svg { inline-size: 21px; block-size: 21px; color: white; mix-blend-mode: difference; z-index: 1; }
+.button::before { content: ''; position: absolute; inset: 0; background: var(--accent-color); transform: scaleX(0); transform-origin: left; transition: transform .5s ease-in-out; }
+.button:hover::before { transform: scaleX(1); }
+.button { transition: box-shadow .3s; }
+.button:focus { outline: none; }
+.button:focus-visible { box-shadow: 2px 2px var(--accent-color); }
+.card__icon-button { transition: border-color .3s; }
+.card__icon-button:focus { outline: none; }
+.card__icon-button:focus-visible { border-color: var(--accent-color); }
+.header__logo:focus-visible { outline: 2px solid; outline-offset: 5px; }
+.save-dialog { max-inline-size: min(353px, calc(100% - 34px)); border: 2px solid; padding: 30px; background: var(--surface-color); color: var(--accent-color); font: 14px/1.5 var(--accent-font); text-transform: uppercase; }
+.save-dialog[open] { display: grid; grid-template-columns: 39px 1fr; align-items: center; gap: 30px 20px; }
+.save-dialog > svg { inline-size: 39px; block-size: 39px; }
+.save-dialog form { grid-column: 1 / -1; }
+.save-dialog .button { inline-size: 100%; text-transform: uppercase; }
+.save-dialog::backdrop { background: rgb(0 0 0 / .75); }
