@@ -56,3 +56,20 @@
 .save-dialog form { grid-column: 1 / -1; }
 .save-dialog .button { inline-size: 100%; text-transform: uppercase; }
 .save-dialog::backdrop { background: rgb(0 0 0 / .75); }
+.card__image--1 { filter: grayscale(1); }
+.card__image--2 { filter: saturate(2); }
+.card__image--3 { filter: hue-rotate(30deg); }
+.card__image--4 { filter: invert(.75); }
+.card__image--5 { filter: sepia(.9); }
+.card__image--6 { filter: blur(3px); }
+.card__image--7 { filter: hue-rotate(100deg) saturate(.5) contrast(1.2); }
+@media (width <= 700px) {
+  .header, .content { inline-size: 100%; }
+  .card__label { inset-block-start: 23px; inset-inline-end: 11px; }
+  .save-button { flex-direction: column; }
+  .save-button svg { inline-size: 28px; block-size: 28px; }
+  .save-dialog { padding-inline: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
